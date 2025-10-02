@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cari Tukang Online - Platform Tukang Terpercaya</title>
+    <meta name="description" content="Platform terpercaya untuk menghubungkan Anda dengan tukang profesional di seluruh Indonesia. Mudah, cepat, dan terjamin.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <!-- Logo -->
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i data-lucide="hammer"></i>
+                    </div>
+                    <span class="logo-text">Cari Tukang Online</span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="desktop-nav">
+                    <button onclick="scrollToSection('hero')" class="nav-link">Beranda</button>
+                    <button onclick="scrollToSection('services')" class="nav-link">Layanan</button>
+                    <button onclick="scrollToSection('handymen')" class="nav-link">Tukang</button>
+                    <button onclick="scrollToSection('testimonials')" class="nav-link">Testimoni</button>
+                    <button onclick="scrollToSection('how-it-works')" class="nav-link">Cara Kerja</button>
+                    <button onclick="scrollToSection('contact')" class="nav-link">Kontak</button>
+                </nav>
+
+                <!-- CTA Button & Mobile Menu -->
+                <div class="nav-actions">
+                    <button onclick="scrollToSection('handymen')" class="cta-btn desktop-only">
+                        Cari Tukang Sekarang
+                    </button>
+                    
+                    <!-- Mobile Menu Button -->
+                    <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                        <i data-lucide="menu" class="menu-icon"></i>
+                        <i data-lucide="x" class="close-icon hidden"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-nav hidden">
+                <nav class="mobile-nav-items">
+                    <button onclick="scrollToSection('hero')" class="mobile-nav-link">Beranda</button>
+                    <button onclick="scrollToSection('services')" class="mobile-nav-link">Layanan</button>
+                    <button onclick="scrollToSection('handymen')" class="mobile-nav-link">Tukang</button>
+                    <button onclick="scrollToSection('testimonials')" class="mobile-nav-link">Testimoni</button>
+                    <button onclick="scrollToSection('how-it-works')" class="mobile-nav-link">Cara Kerja</button>
+                    <button onclick="scrollToSection('contact')" class="mobile-nav-link">Kontak</button>
+                    <button onclick="scrollToSection('handymen')" class="cta-btn mobile-cta">
+                        Cari Tukang Sekarang
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1672748341520-6a839e6c05bb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxjb25zdHJ1Y3Rpb24lMjB3b3JrZXJ8ZW58MHx8fHwxNzU5NDAwMjA3fDA&ixlib=rb-4.1.0&q=85" 
+                 alt="Professional Construction Worker" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="container hero-content">
+            <div class="hero-text animate-fade-in">
+                <h1 class="hero-title">
+                    Cari Tukang Terpercaya 
+                    <span class="hero-highlight animate-slide-right">Lebih Mudah & Cepat</span>
+                </h1>
+                <p class="hero-subtitle animate-fade-up delay-500">
+                    Hubungkan Anda dengan tukang profesional hanya dalam beberapa klik.
+                </p>
+                <div class="hero-cta animate-fade-up delay-700">
+                    <button onclick="scrollToSection('handymen')" class="cta-btn-large">
+                        Mulai Sekarang
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="floating-hammer">
+            <i data-lucide="hammer"></i>
+        </div>
+        <div class="floating-wrench">
+            <i data-lucide="wrench"></i>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h2 class="section-title">Layanan Kami</h2>
+                <p class="section-subtitle">
+                    Kami menyediakan berbagai jasa tukang profesional untuk semua kebutuhan rumah Anda
+                </p>
+            </div>
+            
+            <div class="services-grid" id="services-grid">
+                <!-- Services will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Handymen Directory Section -->
+    <section id="handymen" class="handymen">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h2 class="section-title">Tukang Profesional Kami</h2>
+                <p class="section-subtitle">
+                    Pilih dari daftar tukang berpengalaman dan terpercaya di area Anda
+                </p>
+            </div>
+
+            <div class="handymen-grid" id="handymen-grid">
+                <!-- Handymen will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h2 class="section-title">Cara Kerja</h2>
+                <p class="section-subtitle">
+                    Tiga langkah mudah untuk mendapatkan tukang profesional
+                </p>
+            </div>
+
+            <div class="work-steps" id="work-steps">
+                <!-- Steps will be populated by JavaScript -->
+            </div>
+
+            <!-- Features -->
+            <div class="features-grid">
+                <div class="feature animate-fade-up delay-300">
+                    <div class="feature-icon green">
+                        <i data-lucide="check-circle"></i>
+                    </div>
+                    <h4 class="feature-title">Terpercaya</h4>
+                    <p class="feature-desc">Semua tukang telah diverifikasi dan memiliki pengalaman profesional</p>
+                </div>
+                <div class="feature animate-fade-up delay-500">
+                    <div class="feature-icon blue">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h4 class="feature-title">Berpengalaman</h4>
+                    <p class="feature-desc">Rata-rata pengalaman 5+ tahun dalam bidang masing-masing</p>
+                </div>
+                <div class="feature animate-fade-up delay-700">
+                    <div class="feature-icon purple">
+                        <i data-lucide="shield"></i>
+                    </div>
+                    <h4 class="feature-title">Bergaransi</h4>
+                    <p class="feature-desc">Hasil pekerjaan bergaransi dan kepuasan pelanggan terjamin</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header animate-fade-in">
+                <h2 class="section-title">Testimoni Pelanggan</h2>
+                <p class="section-subtitle">
+                    Apa kata pelanggan tentang layanan kami
+                </p>
+            </div>
+            
+            <div class="testimonial-carousel animate-fade-up delay-300">
+                <div class="testimonial-card" id="testimonial-card">
+                    <!-- Current testimonial will be populated by JavaScript -->
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="carousel-btn" onclick="prevTestimonial()">
+                        <i data-lucide="chevron-left"></i>
+                    </button>
+                    
+                    <div class="carousel-dots" id="carousel-dots">
+                        <!-- Dots will be populated by JavaScript -->
+                    </div>
+                    
+                    <button class="carousel-btn" onclick="nextTestimonial()">
+                        <i data-lucide="chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content animate-fade-in">
+                <h2 class="cta-title">
+                    Temukan Tukang Handal untuk 
+                    <span class="cta-highlight">Kebutuhan Anda Sekarang!</span>
+                </h2>
+                <p class="cta-subtitle">
+                    Jangan tunggu lagi. Hubungkan diri Anda dengan tukang profesional terpercaya dalam hitungan menit.
+                </p>
+                <button onclick="scrollToSection('handymen')" class="cta-btn-large">
+                    Cari Tukang Sekarang
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Logo & Description -->
+                <div class="footer-main">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i data-lucide="hammer"></i>
+                        </div>
+                        <span class="logo-text">Cari Tukang Online</span>
+                    </div>
+                    <p class="footer-desc">
+                        Platform terpercaya untuk menghubungkan Anda dengan tukang profesional 
+                        di seluruh Indonesia. Mudah, cepat, dan terjamin.
+                    </p>
+                    <div class="social-links">
+                        <div class="social-link">
+                            <i data-lucide="facebook"></i>
+                        </div>
+                        <div class="social-link">
+                            <i data-lucide="instagram"></i>
+                        </div>
+                        <div class="social-link">
+                            <i data-lucide="twitter"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="footer-nav">
+                    <h4 class="footer-title">Navigasi</h4>
+                    <div class="footer-links">
+                        <button onclick="scrollToSection('hero')" class="footer-link">Beranda</button>
+                        <button onclick="scrollToSection('services')" class="footer-link">Layanan</button>
+                        <button onclick="scrollToSection('handymen')" class="footer-link">Tukang</button>
+                        <button onclick="scrollToSection('testimonials')" class="footer-link">Testimoni</button>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-contact">
+                    <h4 class="footer-title">Kontak</h4>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <i data-lucide="phone"></i>
+                            <span>+62 21 1234 5678</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="mail"></i>
+                            <span>info@caritukang.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="map-pin"></i>
+                            <span>Jl. Sudirman No. 123<br>Jakarta Pusat 10220</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="copyright">
+                        © 2025 Cari Tukang Online. All rights reserved.
+                    </p>
+                    <div class="legal-links">
+                        <a href="#" class="legal-link">Tentang Kami</a>
+                        <a href="#" class="legal-link">Syarat & Ketentuan</a>
+                        <a href="#" class="legal-link">Kebijakan Privasi</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Handyman Modal -->
+    <div id="handyman-modal" class="modal hidden">
+        <div class="modal-overlay" onclick="closeHandymanModal()"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Detail Tukang</h2>
+                <button class="modal-close" onclick="closeHandymanModal()">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            
+            <div class="modal-body" id="modal-body">
+                <!-- Modal content will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
